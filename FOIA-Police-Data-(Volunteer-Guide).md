@@ -1,39 +1,3 @@
-## Police Terminology (In Our Requests)
-* **Law Enforcement Agency (LEA):** Sheriff’s offices and police departments (they call themselves agencies, not departments).
-* **Sworn Officer:** A cop with the power to “enforce the law.” The alternative would be a civilian employee (police tech support staff, secretaries, etc.).
-* **Roster:** A list of cops on an agency’s payroll.
-* **Constitutional Sheriff:** Sheriffs that basically “are the law." (These ones are always custodians of their own records.)
-* **General Orders:** Policies. Most of them should be available for release.
-* **Written Directives:** Orders written by the Chief that pertain to particular matters not necessarily addressed in the General Orders. Not always available for release.
-* **Badge Number:** Number or alphanumeric code (sometimes called a "call sign") assigned to each officer. (They call these out to each other on the radio.)
-* **Division:** Official term for a police department. Run by the Police Chief, commanded by a Deputy Chief. (Ex: Richmond Police)
-* **Bureau/Precinct:** Regional entity within a police department that consists of various units and squads. Commanded by a Captain. (Ex: First Precinct)
-* **Shift/Unit:** Category of officers within a precinct. Consists of one or more squads. Commanded by a Lieutenant. (Ex: Major Crimes)
-* **Squad:** Smallest functional organizational entity in any given precinct, bureau, or division. Squads are supervised by Sergeants. (Ex: Team A)
-* **Lateral Transfer:** A cop that was hired from another law enforcement agency.
-* **Task Force:** Temporary or permanent teams, usually across units or agencies that would not otherwise work together, that form in order to address a particular issue.
-
-## FOIA Terminology
-* **Custodian of records:** Whoever has access to the information you want. This is who you'll submit your request to. Note that most police and sheriffs are custodians of their own records and you need to FOIA them directly, not the city or county in which they operate.
-* **Responsive records:** The documents they give you in response to your request.
-* **Five-day window:** This is how long an agency has to reply to your request.
-* **Extension:** They can ask for an extra 7-10 business days to complete your request. This timeline begins the day the five-day window closes.
-* **Reasonable specificity:** FOIA requires you to identify the records you’re requesting with “reasonable specificity.” In other words, try to think of the document or file type that would contain the information you want. The more specific your request, the more likely they are to get it right.
-* **Exemption:** FOIA allows for certain exemptions, meaning some data is not subject to disclosure.
-* **Discretionary:** You can ask for it and they can disclose it, but they don’t have to.
-* **Mandatory disclosure:** Information they’re required to share with you.
-* **Reasonable charges:** Term used in the text of the Virginia FOIA statute. They can’t charge you exorbitant fees that simply make up for the cost of their operations. They have to fill your request at the lowest possible cost.
-* **Cost estimate:** Before filling your request, you can ask them to let you know how much it costs. If it’s over 00, they might ask you to put down a deposit before they fill it. They won’t usually chase you down for your outstanding fees (which are almost always low), but if you let fees accumulate they might refuse to fill your requests until you pay (and unfortunately that is their right).
-* **Public body:** Any taxpayer-funded government agency. These are subject to FOIA.
-* **Public record:** Information held by the government that’s not classified or exempt.
-* **FOIA Officer:** This is just the employee responsible for completing FOIA requests. Nothing fancy.
-* Fee waiver: Exactly what it sounds like — an agreement to not issue charges. Sometimes allowed if you can argue that what you’re requesting is “in the public interest.” Always request one if you think it's reasonable to do so.
-* **Public interest:** Information that increases transparency or is which contributes to the overall public good.
-* **Personnel exemption:** See “**Templates: If You Run Into Trouble**” below.
-* **Cop stuff that’s exempt or discretionary:** Pretty much anything from Internal Affairs, information pertaining to undercover staffing/operations/logistics, officer disciplinary histories, Super Secret Cop Plans, some of their policies, information regarding something or someone under investigation, information on victims of crimes (that are not you), officer test scores, information on terminations, officer birthdays, and many other fun things. (Race, gender, and dates of hire are discretionary, which means they can release them, but they don’t have to.)
-* **Cop stuff that is not exempt:** Every single one of their policies in their entirety (some can be withheld, not all), every single employee's name (they can withhold undercover officers, but not every single cop), job titles and job classifications, salary/bonuses/overtime pay, _sometimes_ IBRs (reports they fill out every time they answer a call; they may redact names), _sometimes_ UOF reports (use of force reports; they may redact names), information on grants and spending (broadly), information about yourself that is not part of an "active investigation" or pending case.
-_Every time they withhold something, they need to cite an exemption under FOIA (why they're withholding it) and describe the records they're withholding (i.e. 13 pages)._
-
 ## Template: Roster Request
 
 **Dear Custodian of Records:**
@@ -140,3 +104,39 @@ This means that private police departments or constitutional sheriffs are, for t
 [OpenGovVA Resources](https://www.opengovva.org/virginias-foia-resources)
 [Virginia Freedom of Information Advisory Council](https://liaison.lis.virginia.gov/agency/Virginia-Freedom-of-Information-Advisory-Council/): foiacouncil@dls.virginia.gov
 If an agency is blatantly violating FOIA law, you can email these guys and agencies will usually adhere to what they say.
+
+## Police Terminology (In Our Requests)
+* **Law Enforcement Agency (LEA):** Sheriff’s offices and police departments (they call themselves agencies, not departments).
+* **Sworn Officer:** A cop with the power to “enforce the law.” The alternative would be a civilian employee (police tech support staff, secretaries, etc.).
+* **Roster:** A list of cops on an agency’s payroll.
+* **Constitutional Sheriff:** Sheriffs that basically “are the law." (These ones are always custodians of their own records.)
+* **General Orders:** Policies. Most of them should be available for release.
+* **Written Directives:** Orders written by the Chief that pertain to particular matters not necessarily addressed in the General Orders. Not always available for release.
+* **Badge Number:** Number or alphanumeric code (sometimes called a "call sign") assigned to each officer. (They call these out to each other on the radio.)
+* **Division:** Official term for a police department. Run by the Police Chief, commanded by a Deputy Chief. (Ex: Richmond Police)
+* **Bureau/Precinct:** Regional entity within a police department that consists of various units and squads. Commanded by a Captain. (Ex: First Precinct)
+* **Shift/Unit:** Category of officers within a precinct. Consists of one or more squads. Commanded by a Lieutenant. (Ex: Major Crimes)
+* **Squad:** Smallest functional organizational entity in any given precinct, bureau, or division. Squads are supervised by Sergeants. (Ex: Team A)
+* **Lateral Transfer:** A cop that was hired from another law enforcement agency.
+* **Task Force:** Temporary or permanent teams, usually across units or agencies that would not otherwise work together, that form in order to address a particular issue.
+
+## FOIA Terminology
+* **Custodian of records:** Whoever has access to the information you want. This is who you'll submit your request to. Note that most police and sheriffs are custodians of their own records and you need to FOIA them directly, not the city or county in which they operate.
+* **Responsive records:** The documents they give you in response to your request.
+* **Five-day window:** This is how long an agency has to reply to your request.
+* **Extension:** They can ask for an extra 7-10 business days to complete your request. This timeline begins the day the five-day window closes.
+* **Reasonable specificity:** FOIA requires you to identify the records you’re requesting with “reasonable specificity.” In other words, try to think of the document or file type that would contain the information you want. The more specific your request, the more likely they are to get it right.
+* **Exemption:** FOIA allows for certain exemptions, meaning some data is not subject to disclosure.
+* **Discretionary:** You can ask for it and they can disclose it, but they don’t have to.
+* **Mandatory disclosure:** Information they’re required to share with you.
+* **Reasonable charges:** Term used in the text of the Virginia FOIA statute. They can’t charge you exorbitant fees that simply make up for the cost of their operations. They have to fill your request at the lowest possible cost.
+* **Cost estimate:** Before filling your request, you can ask them to let you know how much it costs. If it’s over 00, they might ask you to put down a deposit before they fill it. They won’t usually chase you down for your outstanding fees (which are almost always low), but if you let fees accumulate they might refuse to fill your requests until you pay (and unfortunately that is their right).
+* **Public body:** Any taxpayer-funded government agency. These are subject to FOIA.
+* **Public record:** Information held by the government that’s not classified or exempt.
+* **FOIA Officer:** This is just the employee responsible for completing FOIA requests. Nothing fancy.
+* Fee waiver: Exactly what it sounds like — an agreement to not issue charges. Sometimes allowed if you can argue that what you’re requesting is “in the public interest.” Always request one if you think it's reasonable to do so.
+* **Public interest:** Information that increases transparency or is which contributes to the overall public good.
+* **Personnel exemption:** See “**Templates: If You Run Into Trouble**” below.
+* **Cop stuff that’s exempt or discretionary:** Pretty much anything from Internal Affairs, information pertaining to undercover staffing/operations/logistics, officer disciplinary histories, Super Secret Cop Plans, some of their policies, information regarding something or someone under investigation, information on victims of crimes (that are not you), officer test scores, information on terminations, officer birthdays, and many other fun things. (Race, gender, and dates of hire are discretionary, which means they can release them, but they don’t have to.)
+* **Cop stuff that is not exempt:** Every single one of their policies in their entirety (some can be withheld, not all), every single employee's name (they can withhold undercover officers, but not every single cop), job titles and job classifications, salary/bonuses/overtime pay, _sometimes_ IBRs (reports they fill out every time they answer a call; they may redact names), _sometimes_ UOF reports (use of force reports; they may redact names), information on grants and spending (broadly), information about yourself that is not part of an "active investigation" or pending case.
+Note: Every time they withhold something, they need to cite an exemption under FOIA (why they're withholding it) and describe the records they're withholding (i.e. 13 pages).
