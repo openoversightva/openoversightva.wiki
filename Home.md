@@ -36,7 +36,7 @@ This is a resource for our volunteers.
 * [Browse Incidents & Documents by Department](https://openoversightva.org/browse)
 
 ## Contact Us
+* If you have a question about a police officer in your area, your police department's policies, or need help identifying a cop, we may be able to help. Feel free to reach out.
 * For media inquiries, please email [press@openoversightva.org](mailto:press@openoversightva.org). 
 * For legal inquiries, please contact us directly at  [legal@openoversightva.org](mailto:legal@openoversightva.org). 
 * For everything else, including questions about who we are or what we do (or to submit tips), email [alice@openoversightva.org](mailto:alice@openoversightva.org). We hope you enjoy our work.
-* If you have a question about a police officer in your area, your police department's policies, or need help identifying a cop, we may be able to help. Feel free to reach out.
