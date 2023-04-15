@@ -102,10 +102,12 @@ _You'll then format the data we received into these columns (in accordance with 
 <img width="787" alt="Rosters folder Navigation" src="https://user-images.githubusercontent.com/118392825/232199525-9ab52a00-0f12-4019-a368-979cc7b27eb3.png">
 
 2. Copy the URL of the formatted roster you just finished. Open the **Updates** tab on this spreadsheet and add the name of the department you just finished to the list, with a hyperlink to the formatted roster. Add the date you finished in the column to the right.
-<img width="600" alt="Roster Tracking Spreadsheet Screenshot" src="https://user-images.githubusercontent.com/118392825/232199507-e67dff1b-823e-4b36-827a-d4b9b1a44b70.png">
+
+> <img width="400" alt="Roster Tracking Spreadsheet Screenshot" src="https://user-images.githubusercontent.com/118392825/232199507-e67dff1b-823e-4b36-827a-d4b9b1a44b70.png">
 
 3. If you remember, update the [FOIA Tracking/Roster Status (2023)](https://docs.google.com/spreadsheets/d/1RUXs4imkZ3qj7XnwIL95OhrxTax6z3DZ4ZHGVacXUaU/edit?usp=sharing) spreadsheet (change your department's status from **Received** to **Formatted** using the dropdown) and select the date last updated from the dropdown. _If you don't remember, it's no big deal — we can add this later._
-<img width="579" alt="Screen Shot 2023-04-15 at 4 17 37 AM" src="https://user-images.githubusercontent.com/118392825/232200123-fcc8da37-9c2f-481d-ba77-cb7b2a442e28.png">
+
+> <img width="400" alt="Screen Shot 2023-04-15 at 4 17 37 AM" src="https://user-images.githubusercontent.com/118392825/232200123-fcc8da37-9c2f-481d-ba77-cb7b2a442e28.png">
 
 **Drop a note that you finished in the groupchat. If you have time, move on to the next roster :)**
 Feel free to message Alice, Kevin, or the OpenOversightVA groupchat with any questions. Thank you SO MUCH for your help.
