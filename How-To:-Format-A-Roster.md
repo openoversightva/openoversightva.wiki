@@ -1,13 +1,14 @@
-## Explanation of This Task
+### Explanation of This Task
 
 To gather the data that makes up [OpenOversightVA](openoversightva.org), we submit regular FOIA requests to law enforcement agencies for data on police officers in their employment. The spreadsheets containing this data are our Rosters. 
 ##### Example Roster Request:
 > <img width="826" alt="roster foia screenshot" src="https://user-images.githubusercontent.com/118392825/232201281-8980dbca-54a0-4248-af95-aac9e997491e.png">
 
 
-Agencies provide us this data in a variety of formats. Before we can import this data to OpenOversightVA.org, we have to reformat it for consistency. We know this is just data entry, but it is the backbone of the project. Here's how to do it. (And don't worry, someone will always check your work.)
+Police departments provide us with this data in a variety of formats. Before we can import this data to OpenOversightVA.org, we have to reformat it for consistency. We know this is just data entry, but it is the backbone of the project. Here's how to do it. (And don't worry, someone will always check your work.)
 **Note:** If a roster is taking you more than 30 mins to complete, message Alice or Kevin, we may be able to help — these shouldn't take that long.
 **Links in this Wiki should work for volunteers.**
+Please review this guide before starting. It will save you time.
 
 # Instructions: How to Format A Roster 
 
