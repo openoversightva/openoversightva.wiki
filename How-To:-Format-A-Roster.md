@@ -23,11 +23,7 @@ _(Volunteers should have access. If you don't have access to the Google Drive, m
 
 ### Open in Browser Tab 1: [TO DO: New Rosters (Drive Folder)](https://drive.google.com/drive/folders/1MhCrxScxv0RFbkjpzO6QgOt1uVQTD2Fk?usp=share_link)
 ### Open in Browser Tab 2: [Rosters: Template, Instructions, & Tracking (Spreadsheet) ](https://docs.google.com/spreadsheets/d/1J-5kUp3jp4hj4f3iF26ZlMb8Pdz4dSKX6K6sCX_IlKc/edit?usp=sharing)
-<img width="300" alt="Roster Tracking Spreadsheet Screenshot" src="https://user-images.githubusercontent.com/118392825/232196192-20245350-f165-47ae-8faa-e98848df6547.png">
-
 ### Open in Browser Tab 3: [FOIA Tracking/Roster Status (Spreadsheet)](https://docs.google.com/spreadsheets/d/1RUXs4imkZ3qj7XnwIL95OhrxTax6z3DZ4ZHGVacXUaU/edit?usp=sharing)
-<img width="300" alt="Screen Shot 2023-04-15 at 3 23 29 AM" src="https://user-images.githubusercontent.com/118392825/232196104-f6aadb90-abcf-47e0-b859-c5a587cd1cfc.png">
-
 ### Open in Browser Tab 4 (If Needed): [ConvertCase](https://convertcase.net/)
 
 ## II. Select a roster from the folder [NEW Rosters: To Do](https://drive.google.com/drive/folders/1MhCrxScxv0RFbkjpzO6QgOt1uVQTD2Fk?usp=share_link).
@@ -54,6 +50,7 @@ _Once finished, you'll create a new folder with the title of the department in t
 ## IV. Open the roster XLS sheet. 
 1. Select + at the bottom and create a new tab within your spreadsheet. Title it **Formatted**. 
 2. Rename the first tab with the unchanged original data we received **Original**.
+> <img width="750" alt="Example Roster (WCSO) — ORIGINAL" src="https://user-images.githubusercontent.com/118392825/232194778-fefb8090-22c5-4732-93f7-fc273ca60f61.png">
 
 ## V. Copy and paste the data in the original sheet into the appropriate Template columns.
 1. Open the [Rosters: Template, Instructions, & Tracking ](https://docs.google.com/spreadsheets/d/1J-5kUp3jp4hj4f3iF26ZlMb8Pdz4dSKX6K6sCX_IlKc/edit?usp=sharing) sheet. 
@@ -64,29 +61,31 @@ _Once finished, you'll create a new folder with the title of the department in t
 
 _You'll then format the data we received into these columns (in accordance with the style notes provided by the green Example text. Delete the green Example text in your new file, of course)._
 
+**Example Completed Roster:**
+<img width="1000" alt="Example Roster (WCSO) — Formatted" src="https://user-images.githubusercontent.com/118392825/232194810-810b2dd3-ff28-46c7-8b5f-d96501e1bdfe.png">
 
 
 #### Do not change the order of these columns, nor their titles.
 
 # Important Notes: Things That Happen
 ### Capitalization:
+
+> * **If data is in all caps:** Copy and paste it into [ConvertCase](https://convertcase.net/), select **Title Case** to convert it, then copy and paste it back (into the appropriate columns). 
 > <img width="408" alt="ConvertCase Title Case" src="https://user-images.githubusercontent.com/118392825/232198212-d5c95362-97e4-41f3-bc3d-aab9042b8156.png">
 
-* **If data is in all caps:** Copy and paste it into [ConvertCase](https://convertcase.net/), select **Title Case** to convert it, then copy and paste it back (into the appropriate columns). 
-_You may have to enter some data manually at times, but this should be the exception._
 
 ### Race & Gender
-* **If **Race** and **Gender** are missing:** Enter **Not Sure** for all. `
-(You can enter it once, copy it, then select all empty columns & paste it to repeat).`
-You can also guess the gender for super obvious names (i.e. Michael Jr.), but if you're at all in doubt from a name (i.e. "Cody" or "Skyler," enter Not Sure.) If you do this, please make a note so we can verify these.
+> * **If **Race** and **Gender** are missing:** Enter **Not Sure** for all. `
+> (You can enter it once, copy it, then select all empty columns & paste it to repeat).`
+> You can also guess the gender for super obvious names (i.e. Michael Jr.), but if you're at all in doubt from a name (i.e. "Cody" or "Skyler," enter Not Sure.) If you do this, please make a note so we can verify these.
 
 ### Rank & Unit
-* **If the **Ranks** are spelled oddly (or misspelled), have lots of abbreviations, or are otherwise inconsistent:** Correct them to make them pretty. Same deal for **Units**. Just make sure you don't change the information itself. 
-(i.e. "**1st Lt.**" looks better as "**First Lieutenant**;" "**SRO**" makes more sense as "_School Resource Officer_". You can use **Edit** > **Find & Replace** to change these, just make sure not to change the information itself.
+> * **If the **Ranks** are spelled oddly (or misspelled), have lots of abbreviations, or are otherwise inconsistent:** Correct them to make them pretty. Same deal for **Units**. Just make sure you don't change the information itself. 
+> (i.e. "**1st Lt.**" looks better as "**First Lieutenant**;" "**SRO**" makes more sense as "_School Resource Officer_". You can use **Edit** > **Find & Replace** to change these, just make sure not to change the information itself.
 
 ### Names
-* **If the names were provided in a single column** (ie. Kristina Dorner): You can insert three blank columns to the right of this data, then select **Data** > **Split Text to columns** (For Separator, select Space) then copy and paste the separated data into the appropriate columns more easily.
-* **If other data is missing:** Just leave those fields blank.
+> * **If the names were provided in a single column** (ie. Kristina Dorner): You can insert three blank columns to the right of this data, then select **Data** > **Split Text to columns** (For Separator, select Space) then copy and paste the separated data into the appropriate columns more easily.
+> * **If other data is missing:** Just leave those fields blank.
 
 ### Salaries, Overtime, & Total Pay
 **Note:** Check the Salary Data as you copy & paste
