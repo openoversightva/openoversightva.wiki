@@ -7,14 +7,7 @@ To gather the data that makes up [OpenOversightVA](openoversightva.org), we subm
 
 Agencies provide us this data in a variety of formats. Before we can import this data to OpenOversightVA.org, we have to reformat it for consistency. We know this is just data entry, but it is the backbone of the project. Here's how to do it. (And don't worry, someone will always check your work.)
 **Note:** If a roster is taking you more than 30 mins to complete, message Alice or Kevin, we may be able to help — these shouldn't take that long.
-Links in this Wiki should work for volunteers.
-
-### Example Preview: 
-Original Roster (_As Received by FOIA Request)_ vs. Formatted Roster _(Ready for Import)_ 
-
-_Select Image to Enlarge._
-
-<img width="500" alt="Example Roster (WCSO) — ORIGINAL" src="https://user-images.githubusercontent.com/118392825/232194778-fefb8090-22c5-4732-93f7-fc273ca60f61.png">  <img width="500" alt="Example Roster (WCSO) — Formatted" src="https://user-images.githubusercontent.com/118392825/232194810-810b2dd3-ff28-46c7-8b5f-d96501e1bdfe.png">
+**Links in this Wiki should work for volunteers.**
 
 # Instructions: How to Format A Roster 
 
