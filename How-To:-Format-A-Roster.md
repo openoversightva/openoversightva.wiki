@@ -123,4 +123,4 @@ _If you don't remember, it's no big deal — we can add this later._
 
 6. Move on to the next roster.
 
-Thank you SO MUCH for your help. Our site couldn't exist without your hard work.
+Thank you SO MUCH for your help. This site couldn't exist without your hard work.
