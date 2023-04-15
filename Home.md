@@ -1,9 +1,15 @@
-**Welcome to the [OpenOversightVA](openoversightva.org) wiki! This is a resource for our volunteers.** For questions about who we are what we do, email [alice@openoversightva.org](mailto:alice@openoversightva.org). 
-For legal inquiries, please contact us directly at  [legal@openoversightva.org](mailto:legal@openoversightva.org).
+**Welcome to the [OpenOversightVA](openoversightva.org) wiki! This is a resource for our volunteers.
+
+## Who We Are
+* OpenOversightVA is Virginia's only statewide police transparency database. We maintain data on police departments through public records, open-source intelligence research, community contributions, and Freedom of Information Act requests. Created in October 2022 and inspired by Open Oversight (created by [Lucy Parsons Labs](openoversight.com)), we are an independent, decentralized, and fully autonomous collective run entirely by dedicated volunteer researchers, digital archivists, data enthusiasts, and others with a passion for police transparency through public records.
+* In the past six months alone, we've collected data on over 25,000 sworn law enforcement officers in Virginia, archived over 100 incidents, added over 1,000 photos, and published over 75 full police & sheriff's office policy manuals, many of which had not been previously released to the public. 
+* Our database will always be free and we have received no grants nor support from public institutions. We hope our data is useful to you as we fight for police transparency across the state. 
+* This project was born out of the George Floyd Uprising in Richmond, VA. It is dedicated to victims of police brutality, those brave enough to share their encounters with police officers, and every officer who "doesn't have a name." 
+* For media inquiries, please email [press@openoversightva.org](mailto:press@openoversightva.org). For legal inquiries, please contact us directly at  [legal@openoversightva.org](mailto:legal@openoversightva.org). For everything else, including questions about who we are or what we do (or to submit tips), email [alice@openoversightva.org](mailto:alice@openoversightva.org). We hope you enjoy our work.
+* If you have a question about a police officer in your area, your police department's policies, or need help identifying a cop, we may be able to help. Feel free to reach out.
 
 ## Use Our Website
 * ["Am I A Cop?" Search Officer Database](https://openoversightva.org/search)
-* Browse Departments
 * [Identify A Cop (Name, Department, or Badge Number)](https://openoversightva.org/find)
 * [Try Facial Recognition Search](https://openoversightva.org/faces)
 * [FOIA Library](https://openoversightva.org/documents) | View on [DocumentCloud](https://www.documentcloud.org/app?q=%2Buser%3Aopen-oversight-rva-108012)
