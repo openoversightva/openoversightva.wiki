@@ -22,13 +22,6 @@ This is a resource for our volunteers.
 * [Patreon](https://www.patreon.com/openoversightvirginia)
 * [OpenCollective](https://opencollective.com/rpd-watch/projects/rpd-cwatch/donate?interval=oneTime&amount=20&name=&legalName=&email=)
 
-## Volunteer Links
-
-* [OpenOversightVA Admin Dashboard](https://openoversightva.org/label)
-* [Google Drive (Rosters)](https://drive.google.com/drive/folders/1n-o2WQuHZXlgJZuPoZCAWIEU4XXTIKZ6?usp=share_link)
-* [OOVA Riseup Wiki: Guide to the Website (Admins)](https://we.riseup.net/oova/guide-to-using-the-website)
-* [OOVA Riseup Wiki: FOIA Templates](https://we.riseup.net/oova/foia-templates)
-
 ## Getting Involved
 * If you want to volunteer, you can [create an account](https://openoversightva.org/label). 
 * [Send an email](mailto:alice@openoversightva.org) to request approval. This will allow you to classify images, which is our entry-level task. (You have to send an email or you will not get approved.
@@ -42,7 +35,7 @@ This is a resource for our volunteers.
 * Our database will always be free and we have received no grants nor support from public institutions. We hope our data is useful to you as we fight for police transparency across the state. 
 * This project was born out of the George Floyd Uprising in Richmond, VA. It is dedicated to victims of police brutality, those brave enough to share their encounters with police officers, and every officer who "doesn't have a name." 
 
-##Contact Us
+## Contact Us
 * For media inquiries, please email [press@openoversightva.org](mailto:press@openoversightva.org). 
 * For legal inquiries, please contact us directly at  [legal@openoversightva.org](mailto:legal@openoversightva.org). 
 * For everything else, including questions about who we are or what we do (or to submit tips), email [alice@openoversightva.org](mailto:alice@openoversightva.org). We hope you enjoy our work.
