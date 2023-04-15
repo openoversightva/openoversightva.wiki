@@ -1,7 +1,7 @@
 ### Explanation of This Task
 
 To gather the data that makes up [OpenOversightVA](openoversightva.org), we submit regular FOIA requests to law enforcement agencies for data on police officers in their employment. The spreadsheets containing this data are our Rosters. 
-##### Example Roster Request:
+##### Example Roster Request
 > <img width="826" alt="roster foia screenshot" src="https://user-images.githubusercontent.com/118392825/232201281-8980dbca-54a0-4248-af95-aac9e997491e.png">
 
 
