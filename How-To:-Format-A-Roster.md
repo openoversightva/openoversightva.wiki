@@ -24,7 +24,7 @@ _(Volunteers should have access. If you don't have access to the Google Drive, m
 1. Select any roster in this folder.
 _Once finished, you'll create a new folder with the title of the department in the main Rosters folder (if one does not already exist) & move the roster you just finished there._
 
-<img width="523" alt="To Do   New Rosters folder" src="https://user-images.githubusercontent.com/118392825/232197112-78a52f4d-acc3-4b2b-846c-7fa69ad50799.png">
+> <img width="523" alt="To Do   New Rosters folder" src="https://user-images.githubusercontent.com/118392825/232197112-78a52f4d-acc3-4b2b-846c-7fa69ad50799.png">
 
 
 ## III. If the roster is a PDF file, convert it to an XLS spreadsheet. If not applicable, skip this step.
