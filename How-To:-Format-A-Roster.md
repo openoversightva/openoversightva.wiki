@@ -35,8 +35,6 @@ _You can try copying and pasting the data from the PDF into a new spreadsheet if
 > * **To convert the file, go to [PDF24 Excel Converter](https://tools.pdf24.org/en/pdf-to-excel#s=1681314835569)** (best accuracy, try this one first).
 > * If pdf24 doesn't work (usually the case if the PDF is a scanned image), try [OCR2Edit](https://www.ocr2edit.com/convert-to-excel). 
 > * If this STILL doesn't work, try [DocParser](https://app.docparser.com/). DocParser is an AI-powered file parser that can covert pretty much anything. You can sign up for a free trial without a credit card (it takes 2 minutes, but it's still faster than manually retyping all this data). 
-> <img width="300" alt="PDF to XLS screenshot" src="https://user-images.githubusercontent.com/118392825/232197086-d45e2b1a-7991-4e42-b74c-31ba0e1304e8.png">
-
 
 **2. Download the roster spreadsheet and reupload it to Google Drive.**
 
@@ -98,17 +96,21 @@ _You'll then format the data we received into these columns (in accordance with 
 
 ## VI. Once you're finished formatting the roster, update the appropriate spreadsheets.
 
-1. If there's not already a folder for this department in the main [Rosters](https://drive.google.com/drive/folders/1n-o2WQuHZXlgJZuPoZCAWIEU4XXTIKZ6?usp=share_link) folder, create one. Move the completed sheet (& original file, if applicable) out of [TO DO (New Rosters)](https://drive.google.com/drive/folders/1MhCrxScxv0RFbkjpzO6QgOt1uVQTD2Fk?usp=share_link) and into this folder.
+1. If there's not already a folder for this department in the main [Rosters](https://drive.google.com/drive/folders/1n-o2WQuHZXlgJZuPoZCAWIEU4XXTIKZ6?usp=share_link) folder, create one. 
+* Move the completed sheet (& original file, if applicable) out of [TO DO (New Rosters)](https://drive.google.com/drive/folders/1MhCrxScxv0RFbkjpzO6QgOt1uVQTD2Fk?usp=share_link) and into this folder.
 
 > <img width="450" alt="Rosters folder Navigation" src="https://user-images.githubusercontent.com/118392825/232199525-9ab52a00-0f12-4019-a368-979cc7b27eb3.png">
 
-2. Copy the URL of the formatted roster you just finished. Open the **Updates** tab on this spreadsheet and add the name of the department you just finished to the list, with a hyperlink to the formatted roster. Add the date you finished in the column to the right.
+2. Copy the URL of the formatted roster you just finished. 
+* Open the **Updates** tab on this spreadsheet and add the name of the department you just finished to the list, with a hyperlink to the formatted roster. 
+* Add the date you finished in the column to the right.
 
 > <img width="400" alt="Roster Tracking Spreadsheet Screenshot" src="https://user-images.githubusercontent.com/118392825/232199507-e67dff1b-823e-4b36-827a-d4b9b1a44b70.png">
 
-3. If you remember, update the [FOIA Tracking/Roster Status (2023)](https://docs.google.com/spreadsheets/d/1RUXs4imkZ3qj7XnwIL95OhrxTax6z3DZ4ZHGVacXUaU/edit?usp=sharing) spreadsheet (change your department's status from **Received** to **Formatted** using the dropdown) and select the date last updated from the dropdown. _If you don't remember, it's no big deal — we can add this later._
+3. If you remember, update the [FOIA Tracking/Roster Status (2023)](https://docs.google.com/spreadsheets/d/1RUXs4imkZ3qj7XnwIL95OhrxTax6z3DZ4ZHGVacXUaU/edit?usp=sharing) spreadsheet (change your department's status from **Received** to **Formatted** using the dropdown) and select the date last updated from the dropdown. 
+_If you don't remember, it's no big deal — we can add this later._
 
 > <img width="400" alt="Screen Shot 2023-04-15 at 4 17 37 AM" src="https://user-images.githubusercontent.com/118392825/232200123-fcc8da37-9c2f-481d-ba77-cb7b2a442e28.png">
 
 **Drop a note that you finished in the groupchat. If you have time, move on to the next roster :)**
-Feel free to message Alice, Kevin, or the OpenOversightVA groupchat with any questions. Thank you SO MUCH for your help.
+### Feel free to message Alice, Kevin, or the OpenOversightVA groupchat with any questions. Thank you SO MUCH for your help.
