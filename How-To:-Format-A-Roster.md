@@ -11,6 +11,7 @@ Links in this Wiki should work for volunteers.
 
 ### Example Preview: 
 Original Roster (_As Received by FOIA Request)_ vs. Formatted Roster _(Ready for Import)_ 
+
 _Select Image to Enlarge._
 
 <img width="500" alt="Example Roster (WCSO) — ORIGINAL" src="https://user-images.githubusercontent.com/118392825/232194778-fefb8090-22c5-4732-93f7-fc273ca60f61.png">  <img width="500" alt="Example Roster (WCSO) — Formatted" src="https://user-images.githubusercontent.com/118392825/232194810-810b2dd3-ff28-46c7-8b5f-d96501e1bdfe.png">
