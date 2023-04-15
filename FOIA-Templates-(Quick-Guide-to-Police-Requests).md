@@ -1,3 +1,18 @@
+## Police Terminology (In Our Requests)
+* **Law Enforcement Agency (LEA):** Sheriff’s offices and police departments (they call themselves agencies, not departments).
+* **Sworn Officer:** A cop with the power to “enforce the law.” The alternative would be a civilian employee (police tech support staff, secretaries, etc.).
+* **Roster:** A list of cops on an agency’s payroll.
+* **Constitutional Sheriff:** Sheriffs that basically “are the law." (These ones are always custodians of their own records.)
+* **General Orders:** Policies. Most of them should be available for release.
+* **Written Directives:** Orders written by the Chief that pertain to particular matters not necessarily addressed in the General Orders. Not always available for release.
+* **Badge Number:** Number or alphanumeric code (sometimes called a "call sign") assigned to each officer. (They call these out to each other on the radio.)
+* **Division:** Official term for a police department. Run by the Police Chief, commanded by a Deputy Chief. (Ex: Richmond Police)
+* **Bureau/Precinct:** Regional entity within a police department that consists of various units and squads. Commanded by a Captain. (Ex: First Precinct)
+* **Shift/Unit:** Category of officers within a precinct. Consists of one or more squads. Commanded by a Lieutenant. (Ex: Major Crimes)
+* **Squad:** Smallest functional organizational entity in any given precinct, bureau, or division. Squads are supervised by Sergeants. (Ex: Team A)
+* **Lateral Transfer:** A cop that was hired from another law enforcement agency.
+* **Task Force:** Temporary or permanent teams, usually across units or agencies that would not otherwise work together, that form in order to address a particular issue.
+
 ## FOIA Terminology
 * **Custodian of records:** Whoever has access to the information you want. This is who you'll submit your request to. Note that most police and sheriffs are custodians of their own records and you need to FOIA them directly, not the city or county in which they operate.
 * **Responsive records:** The documents they give you in response to your request.
@@ -18,21 +33,6 @@
 * **Cop stuff that’s exempt or discretionary:** Pretty much anything from Internal Affairs, information pertaining to undercover staffing/operations/logistics, officer disciplinary histories, Super Secret Cop Plans, some of their policies, information regarding something or someone under investigation, information on victims of crimes (that are not you), officer test scores, information on terminations, officer birthdays, and many other fun things. (Race, gender, and dates of hire are discretionary, which means they can release them, but they don’t have to.)
 * **Cop stuff that is not exempt:** Every single one of their policies in their entirety (some can be withheld, not all), every single employee's name (they can withhold undercover officers, but not every single cop), job titles and job classifications, salary/bonuses/overtime pay, _sometimes_ IBRs (reports they fill out every time they answer a call; they may redact names), _sometimes_ UOF reports (use of force reports; they may redact names), information on grants and spending (broadly), information about yourself that is not part of an "active investigation" or pending case.
 _Every time they withhold something, they need to cite an exemption under FOIA (why they're withholding it) and describe the records they're withholding (i.e. 13 pages)._
-
-## Police Terminology (In Our Requests)
-* **Law Enforcement Agency (LEA):** Sheriff’s offices and police departments (they call themselves agencies, not departments).
-* **Sworn Officer:** A cop with the power to “enforce the law.” The alternative would be a civilian employee (police tech support staff, secretaries, etc.).
-* **Roster:** A list of cops on an agency’s payroll.
-* **Constitutional Sheriff:** Sheriffs that basically “are the law." (These ones are always custodians of their own records.)
-* **General Orders:** Policies. Most of them should be available for release.
-* **Written Directives:** Orders written by the Chief that pertain to particular matters not necessarily addressed in the General Orders. Not always available for release.
-* **Badge Number:** Number or alphanumeric code (sometimes called a "call sign") assigned to each officer. (They call these out to each other on the radio.)
-* **Division:** Official term for a police department. Run by the Police Chief, commanded by a Deputy Chief. (Ex: Richmond Police)
-* **Bureau/Precinct:** Regional entity within a police department that consists of various units and squads. Commanded by a Captain. (Ex: First Precinct)
-* **Shift/Unit:** Category of officers within a precinct. Consists of one or more squads. Commanded by a Lieutenant. (Ex: Major Crimes)
-* **Squad:** Smallest functional organizational entity in any given precinct, bureau, or division. Squads are supervised by Sergeants. (Ex: Team A)
-* **Lateral Transfer:** A cop that was hired from another law enforcement agency.
-* **Task Force:** Temporary or permanent teams, usually across units or agencies that would not otherwise work together, that form in order to address a particular issue.
 
 ## Template: Roster Request
 
