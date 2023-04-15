@@ -34,14 +34,15 @@ _Every time they withhold something, they need to cite an exemption under FOIA (
 * **Lateral Transfer:** A cop that was hired from another law enforcement agency.
 * **Task Force:** Temporary or permanent teams, usually across units or agencies that would not otherwise work together, that form in order to address a particular issue.
 
-## TEMPLATE: Roster Request
-Dear Custodian of Records:
+## Template: Roster Request
+
+**Dear Custodian of Records:**
 
 Pursuant to § 2.2-3700 of the Code of Virginia, as a resident of Virginia I hereby request the following records: The roster of all sworn law enforcement officers employed with **LAW ENFORCEMENT AGENCY** as of today’s date, with the following data points (or an assortment of documents provided sufficient to indicate the same):
 
 * Last Name, First Name, Middle Initial, Suffix
 * Badge Number
-_* Optional: EEO Gender, EEO Race_
+* Optional: EEO Gender, EEO Race
 * Rank/Job Title
 * Division/Department, Bureau/Precinct, Shift/Unit, Squad
 * Date of First Hire, Date of Current Hire (if different)
@@ -51,7 +52,7 @@ This request is being filed by **NAME**. Please note that I am a citizen and leg
 
 I would prefer this request completed electronically and sent as an email attachment(s) at this address. I request this data in spreadsheet (XLS/XLSx) format if at all possible. If we must receive records as PDF documents, we request they contain machine-readable text.
 
-I respectfully request a fee waiver for this request. Most of the over 300 law enforcement agencies (of varying sizes) across Virginia who have fulfilled near-identical requests to yours today have been able to do so at zero cost. If our request for a fee waiver is denied, we would still like to proceed with our request. I will not require a cost estimate unless the cost of our request exceeds **$AMOUNT YOU’RE WILLING TO PAY**. Should it exceed this amount, we request an itemized breakdown of costs and remind you that Virginia FOIA law requires requests to be fulfilled at the lowest possible cost.
+I respectfully request a fee waiver for this request. If our request for a fee waiver is denied, we would still like to proceed with our request. I will not require a cost estimate unless the cost of our request exceeds **$AMOUNT YOU’RE WILLING TO PAY**. Should it exceed this amount, we request an itemized breakdown of costs and remind you that Virginia FOIA law requires requests to be fulfilled at the lowest possible cost.
 
 Thank you for your time attending to this matter, and thank you for your compliance with Virginia Code § 2.2-3700, the Freedom of Information Act. We look forward to your reply to us at this address within five (5) business days as required by law.
 
@@ -59,9 +60,9 @@ Respectfully,
 **NAME**
 
 
-## TEMPLATE: General Orders/Policies Request
+## Template: General Orders Request
 
-Dear Custodian of Records:
+**Dear Custodian of Records:**
 
 Pursuant to my rights and privileges as a resident of Virginia under Virginia Code §2.2-3700, the Freedom of Information Act, I hereby respectfully request the following records from your agency:
 
@@ -80,12 +81,13 @@ We are grateful for your time spent completing our request and are happy to rece
 
 ### Reasonable Charges
 
-We formally request a fee waiver for this request. Sharing these documents is in the public interest, quickly becoming standard practice, and many departments, small and large, already make this information public. The vast majority of the (over 50) Virginia agencies who have already completed our requests already did not issue any charges at all. We know fulfilling this request may entail work and we are grateful for your time. Agencies that issue cost-prohibitive estimates may have those charges shared publicly, as will the agencies that, for the sake of transparency, provided these records free of charge or at a reasonable cost.
+We formally request a fee waiver for this request. Sharing these documents is in the public interest, quickly becoming standard practice, and many departments, small and large, already make this information public. We know fulfilling this request may entail work and we are grateful for your time.
+* Please be respectfully advised that it is a violation of FOIA law to issue charges per page when we are requesting electronic delivery. 
+* Additionally, please recall that your agency is required to attempt to fulfill our request at the lowest possible cost; if you have arrived at a high estimate, please consider all possible methods of fulfilling our request that could be cheaper and qualify as the lowest possible cost.
 
-Please be respectfully advised that it is a violation of FOIA law to issue charges per page when we are requesting electronic delivery. Additionally, please recall that your agency is required to attempt to fulfill our request at the lowest possible cost; if you have arrived at a high estimate, please consider all possible methods of fulfilling our request that could be cheaper and qualify as the lowest possible cost.
-
-If a cost is required and it is estimated to exceed **$AMOUNT YOU’RE WILLING TO PAY**, we respectfully request a line-item breakdown of charges, including the staff member’s rate of pay. If it is possible for another staff member (whose rate of pay will not inflate the total amount of charges) to fulfill this request, this would be the advisable route under the “lowest possible cost” provision.
-Additionally, if your agency has completed these requests in the past, perhaps these records could be used in our interest to lower the cost of review.
+If a cost is required and it is estimated to exceed **$AMOUNT YOU’RE WILLING TO PAY**, we respectfully request a line-item breakdown of charges, including the staff member’s rate of pay. 
+* If it is possible for another staff member (whose rate of pay will not inflate the total amount of charges) to fulfill this request, this would be the advisable route under the “lowest possible cost” provision.
+* Additionally, if your agency has completed these requests in the past, perhaps these records could be used in our interest to lower the cost of review.
 
 If you need additional time to complete our request, please simply let us know and we are happy to work with you.
 
