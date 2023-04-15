@@ -27,7 +27,9 @@ _(Volunteers should have access. If you don't have access to the Google Drive, m
 > <img width="523" alt="To Do   New Rosters folder" src="https://user-images.githubusercontent.com/118392825/232197112-78a52f4d-acc3-4b2b-846c-7fa69ad50799.png">
 
 
-## III. If the roster is a PDF file, convert it to an XLS spreadsheet. If not applicable, skip this step.
+## III. If the roster is a PDF file, convert it to an XLS spreadsheet. 
+
+If not applicable, skip this step.
 
 **1. If the roster was provided to us in PDF format, convert it to an XLS sheet and reupload it to Google Drive.** 
 _You can try copying and pasting the data from the PDF into a new spreadsheet if it'll let you, but this can be messy. The fastest way is usually to just convert the file from PDF to XLS._
