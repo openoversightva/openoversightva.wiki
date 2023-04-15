@@ -46,25 +46,25 @@ _You can try copying and pasting the data from the PDF into a new spreadsheet if
 ## V. Copy and paste the data in the original sheet into the appropriate Template columns.
 1. Open the [Rosters: Template, Instructions, & Tracking ](https://docs.google.com/spreadsheets/d/1J-5kUp3jp4hj4f3iF26ZlMb8Pdz4dSKX6K6sCX_IlKc/edit?usp=sharing) sheet. 
 2. From the tab navigation at the bottom of this sheet, open the sheet titled [Template & Example](https://docs.google.com/spreadsheets/d/1J-5kUp3jp4hj4f3iF26ZlMb8Pdz4dSKX6K6sCX_IlKc/edit#gid=112716362), select all (Ctr+A, Ctrl+C) in this sheet, then copy and paste the template (Ctrl+V) into the Formatted tab of your new spreadsheet.
+_You'll then format the data we received into these columns (in accordance with the style notes provided by the green Example text. Delete the green Example text in your new file, of course)._
 
 > <img width="1102" alt="Roster-Template" src="https://user-images.githubusercontent.com/118392825/232200831-ad0f9215-17bf-4fb6-a732-7fade0014a72.png">
 
-
-_You'll then format the data we received into these columns (in accordance with the style notes provided by the green Example text. Delete the green Example text in your new file, of course)._
-
 **Example Completed Roster:**
-#### Do not change the order or titles of these columns.
+**Do not change the order or titles of these columns.**
 
 <img width="1000" alt="Example Roster (WCSO) — Formatted" src="https://user-images.githubusercontent.com/118392825/232194810-810b2dd3-ff28-46c7-8b5f-d96501e1bdfe.png">
 
 
 # Important Notes: Things That Happen
-### Capitalization:
-> * **If data is in all caps:** Copy and paste it into [ConvertCase](https://convertcase.net/), select **Title Case** to convert it, then copy and paste it back (into the appropriate columns). 
+### Capitalization
+> **If data is in all caps:** 
+> * Copy and paste it into [ConvertCase](https://convertcase.net/), select **Title Case** to convert it, then copy and paste it back (into the appropriate columns). 
 
 ### Race & Gender
 > **If **Race** and **Gender** are missing:** 
-> * Enter **Not Sure** for all. `
+> * Enter **Not Sure** for all. 
+(The Search function will not work with blank.)
 > (You can enter it once, copy it, then select all empty rows in that columns & paste it to repeat.)`
 > * If you're feeling confident & a roster is short, you can also guess the gender for super obvious names (i.e. Michael Jr.), but if you're at all in doubt about a name (i.e. "Cody" or "Skyler"), please enter **Not Sure**. If you do this, please make a note so we can verify these.
 
@@ -88,18 +88,19 @@ You can use **Edit** > **Find & Replace** to change these, just make sure not to
 > * Enter that sum for Salary2022, enter 0 for all columns in Overtime2022, and then enter that data again for TotalPay2022. 
 > * Leave the other years blank.
 
-### **Don't forget to enter the name of the department as it will appear on [OpenOversightVA.org](http://openoversightva.org/browse) in the Agency column.**
+### Agency
+> **Don't forget to enter the name of the department as it will appear on [OpenOversightVA](http://openoversightva.org/browse) in the Agency column.**
 > **How to Write Department Names:**
 > * If we're updating a roster rather than adding a new department, just check how it's spelled on the [Agencies](https://openoversightva.org/browse) page. (Use Ctrl+F to jump to a name.)
 > For New Departments:
 > * For campus police, we use the acronym, enter the location in parentheses, and then type "Campus Police" 
-> Ex: VMI (Lexington, VA Campus Police)
+> **Ex:** VMI (Lexington, VA Campus Police)
 > * For small-town police, we enter "Town of NAME, VA Police"
-> Ex: Town of South Hill, VA Police
+> **Ex:** Town of South Hill, VA Police
 > * For _all_ police departments, we enter "NAME Police," not "NAME Police Department"
 > * For all sheriff's offices, we enter "NAME County/City Sheriff's Office"
 
-## VI. Once you're finished formatting the roster, update the appropriate spreadsheets.
+## VI. Update the tracking spreadsheets & move the roster out of To Do.
 
 1. If there's not already a folder for this department in the main [Rosters](https://drive.google.com/drive/folders/1n-o2WQuHZXlgJZuPoZCAWIEU4XXTIKZ6?usp=share_link) folder, create one. 
 * Move the completed sheet (& original file, if applicable) out of [TO DO (New Rosters)](https://drive.google.com/drive/folders/1MhCrxScxv0RFbkjpzO6QgOt1uVQTD2Fk?usp=share_link) and into this folder.
@@ -107,7 +108,8 @@ You can use **Edit** > **Find & Replace** to change these, just make sure not to
 > <img width="450" alt="Rosters folder Navigation" src="https://user-images.githubusercontent.com/118392825/232199525-9ab52a00-0f12-4019-a368-979cc7b27eb3.png">
 
 2. Copy the URL of the formatted roster you just finished. 
-* Open the **Updates** tab on this spreadsheet and add the name of the department you just finished to the list, with a hyperlink to the formatted roster. 
+3. Open [Rosters: Template, Instructions, & Tracking (Spreadsheet) ](https://docs.google.com/spreadsheets/d/1J-5kUp3jp4hj4f3iF26ZlMb8Pdz4dSKX6K6sCX_IlKc/edit?usp=sharing).
+* Go yo the **Updates** tab on this spreadsheet and add the name of the department you just finished to the list, with a hyperlink to the formatted roster. 
 * Add the date you finished in the column to the right.
 
 > <img width="400" alt="Roster Tracking Spreadsheet Screenshot" src="https://user-images.githubusercontent.com/118392825/232199507-e67dff1b-823e-4b36-827a-d4b9b1a44b70.png">
@@ -117,5 +119,6 @@ _If you don't remember, it's no big deal — we can add this later._
 
 > <img width="400" alt="Screen Shot 2023-04-15 at 4 17 37 AM" src="https://user-images.githubusercontent.com/118392825/232200123-fcc8da37-9c2f-481d-ba77-cb7b2a442e28.png">
 
-**Drop a note that you finished in the groupchat. If you have time, move on to the next roster :)**
-### Feel free to message Alice, Kevin, or the OpenOversightVA groupchat with any questions. Thank you SO MUCH for your help.
+**Drop a note in the groupchat. If you have time, move on to the next roster :)**
+
+Feel free to message Alice, Kevin, or the OpenOversightVA groupchat with any questions. Thank you SO MUCH for your help.
