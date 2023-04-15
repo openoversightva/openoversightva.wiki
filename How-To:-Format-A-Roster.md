@@ -14,34 +14,34 @@ Agencies provide us this data in a variety of formats. Before we can import this
 ## I. Open the following links in your browser as new tabs:
 _(Volunteers should have access. If you don't have access to the Google Drive, message the group chat on Signal, DM Kevin or Alice, or email [alice@openoversightva.org.](mailto:alice@openoversightva.org.).)_
 
-### Open in Browser Tab 1: [TO DO: New Rosters (Drive Folder)](https://drive.google.com/drive/folders/1MhCrxScxv0RFbkjpzO6QgOt1uVQTD2Fk?usp=share_link)
-### Open in Browser Tab 2: [Rosters: Template, Instructions, & Tracking (Spreadsheet) ](https://docs.google.com/spreadsheets/d/1J-5kUp3jp4hj4f3iF26ZlMb8Pdz4dSKX6K6sCX_IlKc/edit?usp=sharing)
-### Open in Browser Tab 3: [FOIA Tracking/Roster Status (Spreadsheet)](https://docs.google.com/spreadsheets/d/1RUXs4imkZ3qj7XnwIL95OhrxTax6z3DZ4ZHGVacXUaU/edit?usp=sharing)
-### Open in Browser Tab 4 (If Needed): [ConvertCase](https://convertcase.net/)
+> * Open in Browser Tab 1: [TO DO: New Rosters (Drive Folder)](https://drive.google.com/drive/folders/1MhCrxScxv0RFbkjpzO6QgOt1uVQTD2Fk?usp=share_link)
+> * Open in Browser Tab 2: [Rosters: Template, Instructions, & Tracking (Spreadsheet) ](https://docs.google.com/spreadsheets/d/1J-5kUp3jp4hj4f3iF26ZlMb8Pdz4dSKX6K6sCX_IlKc/edit?usp=sharing)
+> * Open in Browser Tab 3: [FOIA Tracking/Roster Status (Spreadsheet)](https://docs.google.com/spreadsheets/d/1RUXs4imkZ3qj7XnwIL95OhrxTax6z3DZ4ZHGVacXUaU/edit?usp=sharing)
+> * Open in Browser Tab 4 (If Needed): [ConvertCase](https://convertcase.net/)
 
 ## II. Select a roster from the folder [NEW Rosters: To Do](https://drive.google.com/drive/folders/1MhCrxScxv0RFbkjpzO6QgOt1uVQTD2Fk?usp=share_link).
-<img width="523" alt="To Do   New Rosters folder" src="https://user-images.githubusercontent.com/118392825/232197112-78a52f4d-acc3-4b2b-846c-7fa69ad50799.png">
 
 1. Select any roster in this folder.
 _Once finished, you'll create a new folder with the title of the department in the main Rosters folder (if one does not already exist) & move the roster you just finished there._
 
-## III. Ensure the roster is in XLS format.
-
-**1. If the roster was provided to us in PDF format, convert it to an XLS sheet and reupload it to Google Drive. **
-
-**_We are aware of how time-consuming this is and unfortunately, at present there is no way around it._**
-
-* You can try copying and pasting the data from the PDF into a new spreadsheet if it'll let you, but this can be messy. The fastest way is usually to just convert the file from PDF to XLS.
-* To convert the file, go to [PDF24 Excel Converter](https://tools.pdf24.org/en/pdf-to-excel#s=1681314835569) (best accuracy, try this one first).
-
-> <img width="250" alt="PDF to XLS screenshot" src="https://user-images.githubusercontent.com/118392825/232197086-d45e2b1a-7991-4e42-b74c-31ba0e1304e8.png">
+<img width="523" alt="To Do   New Rosters folder" src="https://user-images.githubusercontent.com/118392825/232197112-78a52f4d-acc3-4b2b-846c-7fa69ad50799.png">
 
 
-* If pdf24 doesn't work (usually the case if the PDF is a scanned image), try [OCR2Edit](https://www.ocr2edit.com/convert-to-excel). 
-* If all else fails (i.e. if you are completely doomed), [DocParser](https://app.docparser.com/) is an AI-powered file parser that will save you, but it takes a minute to set up (still less time than manually retyping the data). You can sign up for a free trial without a credit card and it is completely worth it. 
+## III. If the roster is a PDF file, convert it to an XLS spreadsheet. If not applicable, skip this step.
 
-## IV. Open the roster XLS sheet. 
-1. Select + at the bottom and create a new tab within your spreadsheet. Title it **Formatted**. 
+**1. If the roster was provided to us in PDF format, convert it to an XLS sheet and reupload it to Google Drive.** 
+_You can try copying and pasting the data from the PDF into a new spreadsheet if it'll let you, but this can be messy. The fastest way is usually to just convert the file from PDF to XLS._
+
+> * **To convert the file, go to [PDF24 Excel Converter](https://tools.pdf24.org/en/pdf-to-excel#s=1681314835569)** (best accuracy, try this one first).
+> * If pdf24 doesn't work (usually the case if the PDF is a scanned image), try [OCR2Edit](https://www.ocr2edit.com/convert-to-excel). 
+> * If this STILL doesn't work, try [DocParser](https://app.docparser.com/). DocParser is an AI-powered file parser that can covert pretty much anything. You can sign up for a free trial without a credit card (it takes 2 minutes, but it's still faster than manually retyping all this data). 
+> <img width="300" alt="PDF to XLS screenshot" src="https://user-images.githubusercontent.com/118392825/232197086-d45e2b1a-7991-4e42-b74c-31ba0e1304e8.png">
+
+
+**2. Download the roster spreadsheet and reupload it to Google Drive.**
+
+## IV. Open the roster spreadsheet. 
+1. Select **+** at the bottom and create a new tab within your spreadsheet. Title it **Formatted**. 
 2. Rename the first tab with the unchanged original data we received **Original**.
 > <img width="750" alt="Example Roster (WCSO) — ORIGINAL" src="https://user-images.githubusercontent.com/118392825/232194778-fefb8090-22c5-4732-93f7-fc273ca60f61.png">
 
