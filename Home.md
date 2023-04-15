@@ -41,5 +41,9 @@ This is a resource for our volunteers.
 * In the past six months alone, we've collected data on over 25,000 sworn law enforcement officers in Virginia, archived over 100 incidents, added over 1,000 photos, and published over 75 full police & sheriff's office policy manuals, many of which had not been previously released to the public. 
 * Our database will always be free and we have received no grants nor support from public institutions. We hope our data is useful to you as we fight for police transparency across the state. 
 * This project was born out of the George Floyd Uprising in Richmond, VA. It is dedicated to victims of police brutality, those brave enough to share their encounters with police officers, and every officer who "doesn't have a name." 
-* For media inquiries, please email [press@openoversightva.org](mailto:press@openoversightva.org). For legal inquiries, please contact us directly at  [legal@openoversightva.org](mailto:legal@openoversightva.org). For everything else, including questions about who we are or what we do (or to submit tips), email [alice@openoversightva.org](mailto:alice@openoversightva.org). We hope you enjoy our work.
+
+##Contact Us
+* For media inquiries, please email [press@openoversightva.org](mailto:press@openoversightva.org). 
+* For legal inquiries, please contact us directly at  [legal@openoversightva.org](mailto:legal@openoversightva.org). 
+* For everything else, including questions about who we are or what we do (or to submit tips), email [alice@openoversightva.org](mailto:alice@openoversightva.org). We hope you enjoy our work.
 * If you have a question about a police officer in your area, your police department's policies, or need help identifying a cop, we may be able to help. Feel free to reach out.
