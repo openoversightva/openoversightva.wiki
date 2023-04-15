@@ -43,7 +43,7 @@ _You can try copying and pasting the data from the PDF into a new spreadsheet if
 2. Rename the first tab with the unchanged original data we received **Original**.
 > <img width="750" alt="Example Roster (WCSO) — ORIGINAL" src="https://user-images.githubusercontent.com/118392825/232194778-fefb8090-22c5-4732-93f7-fc273ca60f61.png">
 
-## V. Copy and paste the data in the original sheet into the appropriate Template columns.
+## V. Copy and paste the data into the appropriate Template columns.
 1. Open the [Rosters: Template, Instructions, & Tracking ](https://docs.google.com/spreadsheets/d/1J-5kUp3jp4hj4f3iF26ZlMb8Pdz4dSKX6K6sCX_IlKc/edit?usp=sharing) sheet. 
 2. From the tab navigation at the bottom of this sheet, open the sheet titled [Template & Example](https://docs.google.com/spreadsheets/d/1J-5kUp3jp4hj4f3iF26ZlMb8Pdz4dSKX6K6sCX_IlKc/edit#gid=112716362), select all (Ctr+A, Ctrl+C) in this sheet, then copy and paste the template (Ctrl+V) into the Formatted tab of your new spreadsheet.
 _You'll then format the data we received into these columns (in accordance with the style notes provided by the green Example text. Delete the green Example text in your new file, of course)._
@@ -56,7 +56,8 @@ _You'll then format the data we received into these columns (in accordance with 
 <img width="1000" alt="Example Roster (WCSO) — Formatted" src="https://user-images.githubusercontent.com/118392825/232194810-810b2dd3-ff28-46c7-8b5f-d96501e1bdfe.png">
 
 
-### Important Notes: How to Format Fields (And Various Issues That Happen)
+## VI. Clean up any misspellings or irregularities in the data.
+
 #### Capitalization
 > **If data is in all caps:** 
 > * Copy and paste it into [ConvertCase](https://convertcase.net/), select **Title Case** to convert it, then copy and paste it back (into the appropriate columns). 
