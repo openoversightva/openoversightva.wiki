@@ -12,7 +12,7 @@ Please review this guide before starting. It will save you time.
 
 # Instructions: How to Format A Roster 
 
-## I. Open the following links in your browser as new tabs:
+## 1. Open the following links in your browser as new tabs:
 _(Volunteers should have access. If you don't have access to the Google Drive, message the group chat on Signal, DM Kevin or Alice, or email [alice@openoversightva.org.](mailto:alice@openoversightva.org.).)_
 
 > * Open in Browser Tab 1: [TO DO: New Rosters (Drive Folder)](https://drive.google.com/drive/folders/1MhCrxScxv0RFbkjpzO6QgOt1uVQTD2Fk?usp=share_link)
@@ -20,14 +20,14 @@ _(Volunteers should have access. If you don't have access to the Google Drive, m
 > * Open in Browser Tab 3: [FOIA Tracking/Roster Status (Spreadsheet)](https://docs.google.com/spreadsheets/d/1RUXs4imkZ3qj7XnwIL95OhrxTax6z3DZ4ZHGVacXUaU/edit?usp=sharing)
 > * Open in Browser Tab 4 (If Needed): [ConvertCase](https://convertcase.net/)
 
-## II. Select a roster from the folder [NEW Rosters: To Do](https://drive.google.com/drive/folders/1MhCrxScxv0RFbkjpzO6QgOt1uVQTD2Fk?usp=share_link).
+## 2. Select a roster from the folder [NEW Rosters: To Do](https://drive.google.com/drive/folders/1MhCrxScxv0RFbkjpzO6QgOt1uVQTD2Fk?usp=share_link).
 
 1. Select any roster in this folder.
 
 > <img width="523" alt="To Do   New Rosters folder" src="https://user-images.githubusercontent.com/118392825/232197112-78a52f4d-acc3-4b2b-846c-7fa69ad50799.png">
 
 
-## III. If the roster is a PDF file, convert it to an XLS spreadsheet. 
+## 3. If the roster is a PDF file, convert it to an XLS spreadsheet. 
 
 If not applicable, skip this step.
 
@@ -38,14 +38,15 @@ _You can try copying and pasting the data from the PDF into a new spreadsheet if
 > * If pdf24 doesn't work (usually the case if the PDF is a scanned image), try [OCR2Edit](https://www.ocr2edit.com/convert-to-excel). 
 > * If this STILL doesn't work, try [DocParser](https://app.docparser.com/). DocParser is an AI-powered file parser that can covert pretty much anything. You can sign up for a free trial without a credit card (it takes 2 minutes, but it's still faster than manually retyping all this data). 
 
-**2. Download the roster spreadsheet and reupload it to Google Drive.**
+**2. Download the roster spreadsheet and re-upload it to Google Drive.**
 
-## IV. Open the roster spreadsheet. 
-1. Select **+** at the bottom and create a new tab within your spreadsheet. Title it **Formatted**. 
-2. Rename the first tab with the unchanged original data we received **Original**.
+## 4. Copy and paste the Template fields into your new spreadsheet.
+1. Open the spreadsheet.
+2. Select **+** at the bottom and create a new tab within your spreadsheet. Title it **Formatted**. 
+3. Rename the first tab with the unchanged original data we received **Original**.
 > <img width="750" alt="Example Roster (WCSO) — ORIGINAL" src="https://user-images.githubusercontent.com/118392825/232194778-fefb8090-22c5-4732-93f7-fc273ca60f61.png">
 
-## V. Copy and paste the data into the appropriate Template columns.
+## 5. Copy and paste the data into the appropriate Template columns.
 1. Open the [Rosters: Template, Instructions, & Tracking ](https://docs.google.com/spreadsheets/d/1J-5kUp3jp4hj4f3iF26ZlMb8Pdz4dSKX6K6sCX_IlKc/edit?usp=sharing) sheet. 
 2. From the tab navigation at the bottom of this sheet, open the sheet titled [Template & Example](https://docs.google.com/spreadsheets/d/1J-5kUp3jp4hj4f3iF26ZlMb8Pdz4dSKX6K6sCX_IlKc/edit#gid=112716362), select all (Ctr+A, Ctrl+C) in this sheet, then copy and paste the template (Ctrl+V) into the Formatted tab of your new spreadsheet.
 _You'll then format the data we received into these columns (in accordance with the style notes provided by the green Example text. Delete the green Example text in your new file, of course)._
@@ -58,7 +59,7 @@ _You'll then format the data we received into these columns (in accordance with 
 <img width="1000" alt="Example Roster (WCSO) — Formatted" src="https://user-images.githubusercontent.com/118392825/232194810-810b2dd3-ff28-46c7-8b5f-d96501e1bdfe.png">
 
 
-## VI. Clean up any misspellings or irregularities in the data.
+## 6. Clean up any irregularities in the data.
 
 #### Capitalization
 > **If data is in all caps:** 
@@ -103,7 +104,7 @@ You can use **Edit** > **Find & Replace** to change these, just make sure not to
 > * For _all_ police departments, we enter "NAME Police," not "NAME Police Department"
 > * For all sheriff's offices, we enter "NAME County/City Sheriff's Office"
 
-## VI. Update the tracking spreadsheets & move the roster out of To Do.
+## 7. Update the tracking spreadsheets & move the roster out of To Do.
 
 1. If there's not already a folder for this department in the main [Rosters](https://drive.google.com/drive/folders/1n-o2WQuHZXlgJZuPoZCAWIEU4XXTIKZ6?usp=share_link) folder, create one. 
 * Move the completed sheet (& original file, if applicable) out of [TO DO (New Rosters)](https://drive.google.com/drive/folders/1MhCrxScxv0RFbkjpzO6QgOt1uVQTD2Fk?usp=share_link) and into this folder.
