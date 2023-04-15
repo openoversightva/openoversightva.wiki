@@ -12,7 +12,7 @@ Please review this guide before starting. It will save you time.
 
 # Instructions: How to Format A Roster 
 
-## 1. Open the following links in your browser as new tabs:
+## 1. Open the Google Drive Roster links in your browser as new tabs.
 _(Volunteers should have access. If you don't have access to the Google Drive, message the group chat on Signal, DM Kevin or Alice, or email [alice@openoversightva.org.](mailto:alice@openoversightva.org.).)_
 
 > * Open in Browser Tab 1: [TO DO: New Rosters (Drive Folder)](https://drive.google.com/drive/folders/1MhCrxScxv0RFbkjpzO6QgOt1uVQTD2Fk?usp=share_link)
