@@ -81,7 +81,7 @@ _You'll then format the data we received into these columns (in accordance with 
 You can use **Edit** > **Find & Replace** to change these, just make sure not to change the information itself.
 
 #### Names
-> **If the names were provided in a single column (ie. Kristina Dorner):**
+> **If the names were provided in a single column (ie. Jane Doughnut):**
 > * You can insert three blank columns to the right of this data, then select **Data** > **Split Text to columns** 
 > (For Separator, select Space) then copy and paste the separated data into the appropriate columns more easily.
 > * **If other data is missing:** Just leave those fields blank.
