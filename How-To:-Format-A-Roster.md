@@ -50,4 +50,14 @@ _You'll then format the data we received into these columns (in accordance with 
 
 #### Do not change the order of these columns, nor their titles.
 
-###
+### Important Notes: Things That Happen
+* **If data is in all caps:** Copy and paste it into [ConvertCase](https://convertcase.net/), select **Title Case** to convert it, then copy and paste it back (into the appropriate columns). 
+<img width="408" alt="ConvertCase Title Case" src="https://user-images.githubusercontent.com/118392825/232198212-d5c95362-97e4-41f3-bc3d-aab9042b8156.png">
+_You may have to enter some data manually at times, but this should be the exception._
+* **If **Race** and **Gender** are missing:** Enter **Not Sure** for all. `
+(You can enter it once, copy it, then select all empty columns & paste it to repeat).`
+You can also guess the gender for super obvious names (i.e. Michael Jr.), but if you're at all in doubt from a name (i.e. "Cody" or "Skyler," enter Not Sure.) If you do this, please make a note so we can verify these.
+* **If the **Ranks** are spelled oddly (or misspelled), have lots of abbreviations, or are otherwise inconsistent:** Correct them to make them pretty. Same deal for **Units**. Just make sure you don't change the information itself. 
+(i.e. "**1st Lt.**" looks better as "**First Lieutenant**;" "**SRO**" makes more sense as "_School Resource Officer_". You can use **Edit** > **Find & Replace** to change these, just make sure not to change the information itself.
+* **If the names were provided in a single column **(ie. Kristina Dorner): You can insert three blank columns to the right of this data, then select **Data** > **Split Text to columns** (For Separator, select Space) then copy and paste the separated data into the appropriate columns more easily.
+* **If other data is missing:** Just leave those fields blank.
