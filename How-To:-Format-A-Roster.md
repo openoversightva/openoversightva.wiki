@@ -99,7 +99,8 @@ _You'll then format the data we received into these columns (in accordance with 
 ## VI. Once you're finished formatting the roster, update the appropriate spreadsheets.
 
 1. If there's not already a folder for this department in the main [Rosters](https://drive.google.com/drive/folders/1n-o2WQuHZXlgJZuPoZCAWIEU4XXTIKZ6?usp=share_link) folder, create one. Move the completed sheet (& original file, if applicable) out of [TO DO (New Rosters)](https://drive.google.com/drive/folders/1MhCrxScxv0RFbkjpzO6QgOt1uVQTD2Fk?usp=share_link) and into this folder.
-<img width="787" alt="Rosters folder Navigation" src="https://user-images.githubusercontent.com/118392825/232199525-9ab52a00-0f12-4019-a368-979cc7b27eb3.png">
+
+> <img width="450" alt="Rosters folder Navigation" src="https://user-images.githubusercontent.com/118392825/232199525-9ab52a00-0f12-4019-a368-979cc7b27eb3.png">
 
 2. Copy the URL of the formatted roster you just finished. Open the **Updates** tab on this spreadsheet and add the name of the department you just finished to the list, with a hyperlink to the formatted roster. Add the date you finished in the column to the right.
 
