@@ -36,7 +36,7 @@ _Once finished, you'll create a new folder with the title of the department in t
 
 ## III. Ensure the roster is in XLS format.
 
-1. If the roster was provided to us in PDF format, convert it to an XLS sheet and reupload it to Google Drive.** 
+**1. If the roster was provided to us in PDF format, convert it to an XLS sheet and reupload it to Google Drive. **
 
 **_We are aware of how time-consuming this is and unfortunately, at present there is no way around it._**
 
