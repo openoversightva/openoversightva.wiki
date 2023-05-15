@@ -1,12 +1,15 @@
 Some of the dev stuff is not super obvious, so here's some notes
 
 ### Logging
+
 Prod - Gunicorn generally outputs errors to syslog - /var/log/messages (or /var/log/syslog on other systems)
+
 Dev - docker logs <container id> --follow
 
 ### Making model/schema changes
 
 The project uses flask-db / alembic to auto-generate database DDL changes.
+
 Short version:
 1. make change to models.py
 2. in docker, flask db stamp head
@@ -22,11 +25,13 @@ When deploying a model/schema change to Prod, currently you don't want to copy t
 ### Deploying
 
 When deploying for the first time, you'll need to build the SASS static assets. Ie, yarn build. See package.json for more.
+
 > node-sass --build --recursive OpenOversight/app/static/scss/index.scss -o OpenOversight/app/static/dist
 
 ### Running flask commands
 
 #### Dev
+
 Once you've run `make dev`, your docker containers should be up and running. Find the id for "openoversight_web"
 > docker ps
 Start a bash shell in that container
