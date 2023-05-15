@@ -44,9 +44,14 @@ Run a flask command. Just running flask by itself will show a list of available 
 > flask
 
 #### Prod
+
 > (change to working directory)
+
 > source ../env/bin/activate
+
 > export FLASK_ENV=production
+
 > flask db show
+
 In Prod, you might run into an issue where flask can't write to the log file (/tmp/openoversight.log) because it's owned by the web user.
 Unfortunately, the easiest way to get around this is to shut down the OO service, delete the log file, run your flask commands, delete the log file again, and then restart the OO service.
