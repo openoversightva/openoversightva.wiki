@@ -34,9 +34,13 @@ When deploying for the first time, you'll need to build the SASS static assets. 
 
 Once you've run `make dev`, your docker containers should be up and running. Find the id for "openoversight_web"
 > docker ps
+
 Start a bash shell in that container
+
 > docker exec -ti 0f3d87d83033 bash
+
 Run a flask command. Just running flask by itself will show a list of available commands
+
 > flask
 
 #### Prod
