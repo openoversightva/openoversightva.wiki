@@ -18,10 +18,9 @@ This is a resource for our volunteers.
 
 ## Donate to Our Project
 
-* [GoFundMe](https://www.gofundme.com/open-oversight-va-foia-the-police)
 * [Venmo](https://venmo.com/u/openoversightva)
 * [CashApp](https://cash.app/$openoversight)
-* [Patreon](https://www.patreon.com/openoversightvirginia)
+* [GoFundMe](https://www.gofundme.com/open-oversight-va-foia-the-police)
 
 ## Getting Involved
 * If you want to volunteer, you can [create an account](https://openoversightva.org/label). 
