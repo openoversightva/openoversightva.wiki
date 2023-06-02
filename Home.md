@@ -14,13 +14,14 @@ This is a resource for our volunteers.
 * [WRIC (8 News): "Research finds Virginia trooper involved in deadly shooting of Xzavier Hill previously investigated as Richmond cop"](https://www.wric.com/news/taking-action/report-virginia-trooper-involved-in-deadly-shooting-of-xzavier-hill-previously-investigated-as-richmond-cop)
 * [Richmond Times-Dispatch: "Document published by researchers shows pepper spray violations by Richmond police during '20 protests"](https://richmond.com/news/state-and-regional/crime-and-courts/document-shows-pepper-spray-violations-by-richmond-police-during-20-protests/article_91cb3f52-b143-11ed-b793-27dbe2a13d08.html)
 * [Open Source RVA (WRIR): April 14, 2023 Interview with OpenOversightVA](https://www.wrir.org/2023/04/14/open-source-rva-april-14-2023/)
+* [Virginia Mercury: "FOIA Friday: Chesterfield police roster hearing delayed"](https://www.virginiamercury.com/2023/06/02/foia-friday-what-virginia-officials-withheld-or-disclosed-may-26-june-2-2023/)
 
 ## Donate to Our Project
 
 * [GoFundMe](https://www.gofundme.com/open-oversight-va-foia-the-police)
-* [Paypal](https://www.paypal.com/pools/c/8ThAEuPmSy)
+* [Venmo](https://venmo.com/u/openoversightva)
+* [CashApp](https://cash.app/$openoversight)
 * [Patreon](https://www.patreon.com/openoversightvirginia)
-* [OpenCollective](https://opencollective.com/rpd-watch/projects/rpd-cwatch/donate?interval=oneTime&amount=20&name=&legalName=&email=)
 
 ## Getting Involved
 * If you want to volunteer, you can [create an account](https://openoversightva.org/label). 
