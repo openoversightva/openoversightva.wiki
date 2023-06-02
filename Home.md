@@ -38,6 +38,5 @@ This is a resource for our volunteers.
 
 ## Contact Us
 * If you have a question about a police officer in your area, your police department's policies, or need help identifying a cop, we may be able to help. Feel free to reach out.
-* For media inquiries, please email [press@openoversightva.org](mailto:press@openoversightva.org). 
-* For legal inquiries, please contact us directly at  [legal@openoversightva.org](mailto:legal@openoversightva.org). 
+* For legal inquiries, media requests, or other general questions, please contact us directly at  [info@openoversightva.org](mailto:info@openoversightva.org). 
 * For everything else, including questions about who we are or what we do (or to submit tips), email [alice@openoversightva.org](mailto:alice@openoversightva.org). We hope you enjoy our work.
