@@ -1,5 +1,4 @@
 # Welcome to the [OpenOversightVA](openoversightva.org) wiki! 
-This is a resource for our volunteers.
 
 ## Who We Are
 * [OpenOversightVA](openoversightva.org) is Virginia's only statewide police transparency database. We maintain data on over 200 police departments and sheriff's offices through public records aggregation, open-source intelligence research, community contributions, and, most of all, hundreds of regular Freedom of Information Act requests. 
