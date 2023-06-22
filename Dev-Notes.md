@@ -4,7 +4,7 @@ Some of the dev stuff is not super obvious, so here's some notes
 
 Prod - Gunicorn generally outputs errors to syslog - /var/log/messages (or /var/log/syslog on other systems)
 
-Dev - docker logs <container id> --follow
+Dev - docker logs <container id>
 
 ### Making model/schema changes
 
@@ -22,15 +22,33 @@ Short version:
 
 When deploying a model/schema change to Prod, currently you don't want to copy the migration script over. Just run commands 2-6 as above.
 
+### Secrets
+
+Passwords, API keys, etc are stored in a .env file in OpenOversight/OpenOversight/. 
+
+If you're joining the OOVA dev team, and you need to test S3 file uploads/etc, please reach out to an admin for those environment variables. 
+
 ### Deploying
 
-When deploying for the first time, you'll need to build the SASS static assets. Ie, yarn build. See package.json for more.
+When deploying for the first time, you'll need to build the SASS static assets. Ie, yarn build. See package.json for more. (In Dev, this is done automatically as part of the Makefile/docker-compose)
 
 > node-sass --build --recursive OpenOversight/app/static/scss/index.scss -o OpenOversight/app/static/dist
 
 ### Running flask commands
 
 #### Dev
+
+Before running `make dev`, you might need to export some environment variables for them to get correctly imported into the docker web container. Example:
+
+    source Openoversight/.env
+    export UID
+    export S3_BUCKET_NAME
+    export AWS_ACCESS_KEY_ID
+    export AWS_SECRET_ACCESS_KEY
+    export AWS_DEFAULT_REGION
+    make dev
+
+If you forget to do this, you can just stop your containers and run these commands again.
 
 Once you've run `make dev`, your docker containers should be up and running. Find the id for "openoversight_web"
 > docker ps
