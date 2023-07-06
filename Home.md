@@ -17,6 +17,8 @@
 
 ## Donate to Our Project
 
+* [Donorbox](https://donorbox.org/support-openoversight-va)
+* [PayPal](https://www.paypal.com/donate/?hosted_button_id=AMDBNH5G5CWEN)
 * [Venmo](https://venmo.com/u/openoversightva)
 * [CashApp](https://cash.app/$openoversight)
 * [GoFundMe](https://www.gofundme.com/open-oversight-va-foia-the-police)
