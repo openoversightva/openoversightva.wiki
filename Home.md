@@ -1,10 +1,11 @@
 # Welcome to the [OpenOversightVA](openoversightva.org) wiki! 
 
 ## Who We Are
-* [OpenOversightVA](openoversightva.org) is Virginia's only statewide police transparency database. We maintain data on over 200 police departments and sheriff's offices through public records aggregation, open-source intelligence research, community contributions, and, most of all, hundreds of regular Freedom of Information Act requests. 
-* Created in October 2022 and inspired by Open Oversight (created by [Lucy Parsons Labs](openoversight.com)), we are an independent, decentralized, and fully autonomous collective run entirely by dedicated volunteer researchers, digital archivists, data enthusiasts, and others with a passion for police transparency through public records.
-* In the past six months alone, we've collected data on over 25,000 sworn law enforcement officers in Virginia, archived over 100 incidents, added over 1,000 photos, and published over 75 full police & sheriff's office policy manuals, many of which had not been previously released to the public. 
-* Our database will always be free and we have received no grants nor support from public institutions. We hope our data is useful to you as we fight for police transparency across the state. 
+* [OpenOversightVA](openoversightva.org) is an independent organization and 501(c)(3) nonprofit (effective May 26, 2023) working for police transparency in Virginia. We file hundreds of public records requests a year to over 271 Virginia law enforcement agencies to maintain our database. We also utilize open-source intelligence research, the work of independent journalists, community contributions, and data aggregation to track and publicize information about incidents, investigate officer histories, obtain unreleased agency records, and share information with the public.
+* We maintain data on over 271 police departments and sheriff's offices through public records aggregation, open-source intelligence research, community contributions, and, most of all, hundreds of regular Freedom of Information Act requests. 
+* Created in October 2022 and inspired by Open Oversight (created by [Lucy Parsons Labs](openoversight.com)), we are an independent, decentralized, and fully autonomous collective run entirely by expert researchers and advocates.
+* In the past eight months alone, we've collected data on over 27,000 sworn law enforcement officers in Virginia, archived over 100 incidents, added over 1,000 photos, and published over 75 full police & sheriff's office policy manuals, many of which had not been previously released to the public. 
+* As of May 26, 2023, we are a 501(C)(3) nonprofit recognized by the IRS. Our database will always be free and we have yet received no grants nor support from public institutions. We hope our data is useful to you as we fight for police transparency across the state. 
 * This project was born out of the George Floyd Uprising in Richmond, VA. It is dedicated to victims of police brutality, those brave enough to share their encounters with police officers, and every officer who "doesn't have a name." Now they do.
 
 ## Our Work In the News
@@ -15,13 +16,15 @@
 * [Open Source RVA (WRIR): April 14, 2023 Interview with OpenOversightVA](https://www.wrir.org/2023/04/14/open-source-rva-april-14-2023/)
 * [Virginia Mercury: "FOIA Friday: Chesterfield police roster hearing delayed"](https://www.virginiamercury.com/2023/06/02/foia-friday-what-virginia-officials-withheld-or-disclosed-may-26-june-2-2023/)
 
-## Donate to Our Project
+## [Donate](https://donorbox.org/support-openoversight-va)
+We are a 501(C)(3) nonprofit recognized by the IRS (effective May 26, 2023).
 
-* [Donorbox](https://donorbox.org/support-openoversight-va)
-* [PayPal](https://www.paypal.com/donate/?hosted_button_id=AMDBNH5G5CWEN)
-* [Venmo](https://venmo.com/u/openoversightva)
-* [CashApp](https://cash.app/$openoversight)
-* [GoFundMe](https://www.gofundme.com/open-oversight-va-foia-the-police)
+[Sponsor Our Database & Become A Founding Funder (Make monthly donations of any amount)](https://donorbox.org/openoversightva-monthly(https://donorbox.org/support-openoversight-va)
+* [Donate with Google Pay/Apple Pay/Stripe/Card/ACH](https://donorbox.org/support-openoversight-va)
+* [Donate via PayPal](https://www.paypal.com/donate/?hosted_button_id=AMDBNH5G5CWEN)
+* [Donate on Venmo](https://venmo.com/u/openoversightva)
+* [Donate on CashApp](https://cash.app/$openoversight)
+* [Donate on GoFundMe](https://www.gofundme.com/open-oversight-va-foia-the-police)
 
 ## Getting Involved
 * If you want to volunteer, you can [create an account](https://openoversightva.org/label). 
