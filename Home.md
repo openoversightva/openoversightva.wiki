@@ -22,7 +22,6 @@ We are a 501(C)(3) nonprofit recognized by the IRS (effective May 26, 2023).
 [Sponsor Our Database & Become A Founding Funder (Make monthly donations of any amount)](https://donorbox.org/openoversightva-monthly(https://donorbox.org/support-openoversight-va)
 * [Donate with Google Pay/Apple Pay/Stripe/Card/ACH](https://donorbox.org/support-openoversight-va)
 * [Donate via PayPal](https://www.paypal.com/donate/?hosted_button_id=AMDBNH5G5CWEN)
-* [Donate on Venmo](https://venmo.com/u/openoversightva)
 * [Donate on CashApp](https://cash.app/$openoversight)
 * [Donate on GoFundMe](https://www.gofundme.com/open-oversight-va-foia-the-police)
 
