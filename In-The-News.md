@@ -1,4 +1,4 @@
-* **[Virginia Coalition for Open Government 2023 Panel on Police Oversight (VCOG)]**(https://sites.google.com/opengovva.org/annualconference23)
+* **[Virginia Coalition for Open Government:** 2023 Panelists](https://sites.google.com/opengovva.org/annualconference23)
 * **[Richmond Times-Dispatch:** "Should police officer names be kept secret? Chesterfield department says yes."](https://richmond.com/news/local/crime-courts/foia-chesterfield-police-secret/article_9605503e-2fc5-11ee-8c27-cbc26ed2df8d.html)
 * **[Richmond Times-Dispatch:** "Richmond police charge police transparency group ,800 for their general policies"](https://richmond.com/news/local/crime-and-courts/police-richmond-foia-openoversightva/article_c0439d22-b781-11ed-801e-b35746425d26.html)
 * **[Richmond Times-Dispatch:** "Document shows pepper spray violations by Richmond police during '20 protests"](https://richmond.com/news/state-and-regional/crime-and-courts/document-shows-pepper-spray-violations-by-richmond-police-during-20-protests/article_91cb3f52-b143-11ed-b793-27dbe2a13d08.html)
