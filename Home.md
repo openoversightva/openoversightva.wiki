@@ -1,12 +1,12 @@
-# Welcome to the [OpenOversightVA](openoversightva.org) wiki! 
+# Welcome to the OpenOversightVA Wiki! 
+
+<a target="_blank" href="https://donorbox.org/openoversightva"><img src="https://donorbox.org/images/png-donate/logo-button-medium.png" /></a>
 
 ## Who We Are
-* [OpenOversightVA](openoversightva.org) is an independent organization and 501(c)(3) nonprofit (effective May 26, 2023) working for police transparency in Virginia. We file hundreds of public records requests a year to over 271 Virginia law enforcement agencies to maintain our database. We also utilize open-source intelligence research, the work of independent journalists, community contributions, and data aggregation to track and publicize information about incidents, investigate officer histories, obtain unreleased agency records, and share information with the public.
-* We maintain data on over 271 police departments and sheriff's offices through public records aggregation, open-source intelligence research, community contributions, and, most of all, hundreds of regular Freedom of Information Act requests. 
-* Created in October 2022 and inspired by Open Oversight (created by [Lucy Parsons Labs](openoversight.com)), we are an independent, decentralized, and fully autonomous collective run entirely by expert researchers and advocates.
-* In the past eight months alone, we've collected data on over 27,000 sworn law enforcement officers in Virginia, archived over 100 incidents, added over 1,000 photos, and published over 75 full police & sheriff's office policy manuals, many of which had not been previously released to the public. 
-* As of May 26, 2023, we are a 501(C)(3) nonprofit recognized by the IRS. Our database will always be free and we have yet received no grants nor support from public institutions. We hope our data is useful to you as we fight for police transparency across the state. 
-* This project was born out of the George Floyd Uprising in Richmond, VA. It is dedicated to victims of police brutality, those brave enough to share their encounters with police officers, and every officer who "doesn't have a name." Now they do.
+* [OpenOversightVA](https://openoversightva.org/find) is an open source police data project by the public, for the public. We are a registered 501(c)(3) nonprofit working for law enforcement transparency in Virginia. * We file hundreds of public records requests a year to over 271 Virginia law enforcement agencies to maintain our database. We also utilize open-source intelligence research, the work of independent journalists, community contributions, and data aggregation to track and publicize information about incidents, investigate officer histories, obtain unreleased agency records, and share information with the public.
+* Inspired by Chicago's OpenOversight project by [Lucy Parsons Labs](openoversight.com)) and built as a fork of its open-source code, we are an independent, decentralized, and fully autonomous collective run entirely by volunteers.
+* We've collected data on over 27,000 sworn law enforcement officers in Virginia, archived over 100 incidents, added over 1,000 photos, and published over 75 full police & sheriff's office policy manuals, many of which had not been previously released to the public. 
+* This project emerged in response to events that took place in Richmond, Virginia during the 2020 George Floyd Uprising. It is dedicated to victims of police brutality, those brave enough to share their stories, and every officer who "doesn't have a name." Now they do.
 
 ## Our Work In the News
 * [Virginia Coalition for Open Government 2023 Panel on Police Oversight (VCOG)](https://sites.google.com/opengovva.org/annualconference23)
@@ -18,14 +18,6 @@
 * [Virginia Mercury: "FOIA Friday: Chesterfield police roster hearing delayed"](https://www.virginiamercury.com/2023/06/02/foia-friday-what-virginia-officials-withheld-or-disclosed-may-26-june-2-2023/)
 * [Virginia Mercury: "FOIA Friday: Judge tosses FOIA case after Chesterfield argues Va. police departments can’t be sued"](https://www.virginiamercury.com/2023/06/09/foia-friday-what-virginia-officials-withheld-or-disclosed-june-2-9-2023/)
 * [Virginia Mercury: "FOIA Friday: Chesterfield judge rules county can withhold 521 names from police roster"](https://www.virginiamercury.com/2023/07/28/foia-friday-what-virginia-officials-withheld-or-disclosed-july-21-july-28-2023/)
-
-## [Donate](https://donorbox.org/support-openoversight-va)
-We are a 501(C)(3) nonprofit recognized by the IRS (effective May 26, 2023).
-
-[Sponsor Our Database & Become A Founding Funder (Make monthly donations of any amount)](https://donorbox.org/openoversightva-monthly(https://donorbox.org/support-openoversight-va)
-* [Donate with Google Pay/Apple Pay/Stripe/Card/ACH](https://donorbox.org/support-openoversight-va)
-* [Donate on CashApp](https://cash.app/$openoversight)
-* [Donate on GoFundMe](https://www.gofundme.com/open-oversight-va-foia-the-police)
 
 ## Getting Involved
 * If you want to volunteer, you can [create an account](https://openoversightva.org/label). 
