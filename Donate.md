@@ -1,1 +1,1 @@
-<iframe src="https://donorbox.org/embed/openoversightva?default_interval=m&show_content=true" name="donorbox" allowpaymentrequest="allowpaymentrequest" seamless="seamless" frameborder="0" scrolling="no" height="900px" width="100%" style="max-width: 100%; min-width: 100%; max-height:none!important"></iframe>
+<a target="_blank" href="https://donorbox.org/openoversightva"><img src="https://donorbox.org/images/png-donate/button-medium.png" /></a>
