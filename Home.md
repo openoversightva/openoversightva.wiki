@@ -10,9 +10,21 @@
 
 ## Getting Involved
 * If you want to volunteer, you can [create an account](https://openoversightva.org/label). 
-* [Send an email](mailto:alice@openoversightva.org) to request approval. This will allow you to classify images, which is our entry-level task. (You have to send an email or you will not get approved.
-* If you want to get involved on a more intensive level, in your email please provide an explanation of what connections you have to this project/an existing volunteer who can provide a reference for you, what you'd like to do, and why you'd like to help out. We'll be in touch. All our volunteers start on data entry, but if it's a good fit, we are always looking for researchers as well. 
+* [Send an email](mailto:alice@openoversightva.org) to request approval. This will allow you to classify images, which is our entry-level task. (You have to send an email or you will not get approved.)
+* If you want to get involved on a more intensive level, in your email please provide an explanation of what connections you have to this project/an existing volunteer who can provide a reference for you, what you'd like to do, and why you'd like to help out. We'll be in touch. 
 * You can also email tips or documents to the contact email above, [submit photos](https://openoversightva.org/submit) on our website, or [report an encounter](https://openoversightva.org/incidents/new) you've had with an officer in your area. We appreciate your willingness to help.
+
+### Volunteer Roles
+Volunteers can take on a number of different responsibilities and roles, depending on their interests and skills.
+* Incident tracker (research, data entry)
+* Rosters (sending FOIAs, data formatting)
+* Coder (python, javascript)
+* Designer (HTML, CSS, graphic design)
+* Data manager (SQL, python)
+* Researcher (adding photos, etc)
+* Admin (organizing, paperwork)
+* Press contact (writing skills)
+
 
 ## Use Our Database
 * ["Am I A Cop?" Search Officer Database](https://openoversightva.org/search)
