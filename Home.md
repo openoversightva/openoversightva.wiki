@@ -16,13 +16,13 @@
 
 ### Volunteer Roles
 Volunteers can take on a number of different responsibilities and roles, depending on their interests and skills.
-* Incident tracker (research, data entry)
-* Rosters (sending FOIAs, data formatting)
-* Coder (python, javascript)
-* Designer (HTML, CSS, graphic design)
+* Incident tracker (research, data entry) - needed
+* Rosters (sending FOIAs, data formatting) - _always_ needed
+* Coder (python, javascript) - needed
+* Designer (HTML, CSS, graphic design) - needed
 * Data manager (SQL, python)
-* Researcher (adding photos, etc)
-* Admin (organizing, paperwork)
+* Researcher (adding photos, etc) - needed
+* Admin (organizing, paperwork) - probably needed
 * Press contact (writing skills)
 
 
