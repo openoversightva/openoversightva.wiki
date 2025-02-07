@@ -36,5 +36,6 @@ Volunteers can take on a number of different responsibilities and roles, dependi
 
 ## Contact Us
 * If you have a question about a police officer in your area, your police department's policies, or need help identifying a cop, we may be able to help. Feel free to reach out.
-* For legal inquiries, media requests, or other general questions, please contact us directly at  [admin@openoversightva.org](mailto:admin@openoversightva.org). 
-* For everything else, including questions about who we are or what we do (or to submit tips), email [alice@openoversightva.org](mailto:alice@openoversightva.org). We hope you enjoy our work.
+* For legal inquiries, please email [legal@openoversightva.org](mailto:legal@openoversightva.org). 
+* For press inquiries, please email [press@openoversightva.org](mailto:press@openoversightva.org). 
+* For everything else, including questions about who we are or what we do (or to submit tips), email [contact@openoversightva.org](mailto:contact@openoversightva.org). We hope you enjoy our work.
